@@ -1,4 +1,4 @@
-# Hubot Evolution
+# Semantic Release Evolution
 
 This repository tracks the ongoing evolution of [semantic-release](https://github.com/semantic-release/semantic-release).
 
@@ -32,7 +32,7 @@ The semantic-release maintainers are responsible for the strategic direction of 
 
 ### How to propose a change
 
-1. **Check prior proposals**: many ideas come up frequently, and may either be in active discussion, or may have been discussed and rejected. Please check the [previous proposals][https://github.com/semantic-release/evolutions/pulls?utf8=✓&q=is%3Apr] before proposing something new.
+1. **Check prior proposals**: many ideas come up frequently, and may either be in active discussion, or may have been discussed and rejected. Please check the [previous proposals][https://github.com/semantic-release/evolution/pulls?utf8=✓&q=is%3Apr] before proposing something new.
 1. **Consider the goals of the upcoming release**: Each major release is focused on a [specific set of goals](#goals) described early in the release cycle. When proposing a change, please consider how your proposal fits in with the larger goals of the upcoming release. Proposals that are out of scope may still be considered, but will likely be postponed.
 1. **Socialize the idea**: Before starting the review process, it's helpful to gauge interest from the community. Ideally, the idea would have come up in a discussion in another issue and the consensus was to start an evolution proposal.
 1. **Develop the proposal**: open a Pull Request with a rough sketch of the proposal using the [proposal template](template.md) in the [_drafts](_drafts) directory. Prototyping an implementation and its uses along with the proposal is encouraged, because it helps ensure both technical feasibility of the proposal as well as validating that the proposal solves the problems it is meant to solve.
